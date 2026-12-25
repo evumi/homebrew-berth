@@ -2,27 +2,27 @@
 class Cli < Formula
   desc "Command-line client for the Berth self-hosted PaaS"
   homepage "https://github.com/evumi/homebrew-berth"
-  version "0.5.18"
+  version "0.5.19"
 
   on_macos do
     on_arm do
-      url "https://releases.bunship.site/berth/v0.5.18/berth-darwin-arm64", using: :nounzip
-      sha256 "46421d0aaaafabf67764411a6528cff93b7fb26bcc8e8a2607eb0562876c20bd"
+      url "https://releases.bunship.site/berth/v0.5.19/berth-darwin-arm64", using: :nounzip
+      sha256 "2bca9d6601c745a7a761f04fa3dc43b58c01582153b75a0a442a2ed378bd6fe8"
     end
     on_intel do
-      url "https://releases.bunship.site/berth/v0.5.18/berth-darwin-amd64", using: :nounzip
-      sha256 "60031a2a9fb4e57c237e65f1e14a5c8398fddee3cd43924486f09867ef859d86"
+      url "https://releases.bunship.site/berth/v0.5.19/berth-darwin-amd64", using: :nounzip
+      sha256 "4bb27a3f9d7256a1789c6dfb41a3f089954305e709cb5550ff8214acc9a8533f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.bunship.site/berth/v0.5.18/berth-linux-arm64", using: :nounzip
-      sha256 "83256c75b746cbf557abfab29530f2cfa845b873690e8516c5a67b89a771d689"
+      url "https://releases.bunship.site/berth/v0.5.19/berth-linux-arm64", using: :nounzip
+      sha256 "5ee41bc450c1ebdf0587d8b0089fb737c7094288c786f2acfd479d00160cf74d"
     end
     on_intel do
-      url "https://releases.bunship.site/berth/v0.5.18/berth-linux-amd64", using: :nounzip
-      sha256 "53091939b7ef720855aa87cfd393140713238da854f58bec79fe9679ef63a165"
+      url "https://releases.bunship.site/berth/v0.5.19/berth-linux-amd64", using: :nounzip
+      sha256 "0aadd0ff5a407d75f2d5c0be20ceac4924ec877d1251105585a261fe161e39ba"
     end
   end
 
